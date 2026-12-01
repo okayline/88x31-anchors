@@ -98,3 +98,4 @@ One line per hour the ledger changed. Times are UTC. Each line's proof is in rec
 | 2026-11-28 16:51 | 2225 | `a87d350058a5418f9498555866aa4707c32d4ca25fae11e6a48f555ce9d9571f` | [2026-11-28T16-51-20Z.txt](receipts/2026-11-28T16-51-20Z.txt) |
 | 2026-11-30 03:25 | 2226 | `fbca2fe66ff54f55b7c7acabb975f5a60b8a747cbaf4ed2eb019336efd43c5ed` | [2026-11-30T03-25-21Z.txt](receipts/2026-11-30T03-25-21Z.txt) |
 | 2026-11-30 15:21 | 2228 | `1bd532bcba5768dd6ef321013e727d66006b78ccb5798326b5f97f0157884faf` | [2026-11-30T15-21-35Z.txt](receipts/2026-11-30T15-21-35Z.txt) |
+| 2026-12-01 06:50 | 2231 | `aecb8dee3c1a3439570332b3a89b0b513ffdacf7d0df102190b7afff83a3ab97` | [2026-12-01T06-50-39Z.txt](receipts/2026-12-01T06-50-39Z.txt) |
