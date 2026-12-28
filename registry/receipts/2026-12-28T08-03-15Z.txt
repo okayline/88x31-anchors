@@ -1,0 +1,5 @@
+Shared item registry ledger receipt
+time:    2026-12-28 08:03 UTC
+entries: 1319
+head:    f7f0f44ccd1535e364ca25c0445aa3262afb409abb9acf15a17d9d4b473ce087
+check:   chain ok
